@@ -56,3 +56,4 @@ def La(temp, k, n, Loop, ktt):
 
 main(4,2)
 ```
+參考蘇郁晴與林孫權同學
