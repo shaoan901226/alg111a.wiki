@@ -42,7 +42,6 @@ saved=NULL
 savee=NULL
 saveall=NULL
 
-#暴力
 for a in range(minall,maxall+1):
     for b in range(minall,maxall+1):
         for c in range(minall,maxall+1):
