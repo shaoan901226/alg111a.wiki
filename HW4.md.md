@@ -20,42 +20,7 @@ F(u) = ∫s(t) * e^(-2πiut) dt
 
 
 
-威簾莎士比鴨
-可以用程式碼解釋上面的例子嗎
-好的，我們用 Python 的 numpy 套件來實現傅立葉變換和快速傅立葉變換。
 
-首先，我們需要先安裝 numpy 套件：
-
-Copy code
-pip install numpy
-接下來，我們可以使用 numpy 的 fft 函數來計算快速傅立葉變換：
-
-Copy code
-import numpy as np
-
-# 假設有一個長度為1024的信號s(t)
-s = np.random.rand(1024)
-
-# 計算快速傅立葉變換
-f = np.fft.fft(s)
-
-# 顯示前10個頻譜值
-print(f[:10])
-如果你想要使用傅立葉變換，你可以使用 numpy 的 fftpack 套件中的 fft 函數：
-
-Copy code
-import numpy as np
-from numpy.fft import fftpack
-
-# 假設有一個長度為1024的信號s(t)
-s = np.random.rand(1024)
-
-# 計算傅立葉變換
-f = fftpack.fft(s)
-
-# 顯示前10個頻譜值
-print(f[:10])
-這樣就可以使用 Python 實現傅立葉變換和快速傅立葉變換了。
 
 
 
